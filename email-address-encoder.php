@@ -3,7 +3,7 @@
 Plugin Name: Email Address Encoder
 Plugin URI: https://encoder.till.im/
 Description: A lightweight plugin that protects email addresses from email-harvesting robots by encoding them into decimal and hexadecimal entities.
-Version: 1.0.25
+Version: 1.0.26
 Author: Till Krüss
 Author URI: https://till.im/
 Text Domain: email-address-encoder
@@ -196,7 +196,7 @@ function eae_encode_str( $string, $hex = false ) {
         if ( $ord < 128 ) { // ignore non-ascii chars
             $r = ( $seed * ( 1 + $key ) ) % 100; // pseudo "random function"
 
-            if ( $r > 75 && $char !== '@' && $char !== '.' ); // plain character (not encoded), except @-signs and dots
+            if ( $r > 75 && ctype_alnum( $char ) ); // plain character (not encoded), letters and digits only
             else if ( $hex && $r < 25 ) $chars[ $key ] = '%' . bin2hex( $char ); // hex
             else if ( $r < 45 ) $chars[ $key ] = '&#x' . dechex( $ord ) . ';'; // hexadecimal
             else $chars[ $key ] = "&#{$ord};"; // decimal (ascii)
