@@ -75,6 +75,7 @@ You can use the "Page Scanner" found under _Settings -> Email Encoder_ to see wh
 = 1.0.26 =
 
 * Fixed a stored XSS vulnerability in the `[encode]` shortcode
+* Added missing text domain to a translatable string
 
 = 1.0.25 =
 
