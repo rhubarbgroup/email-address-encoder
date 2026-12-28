@@ -20,7 +20,7 @@ if ( ! defined( 'ABSPATH' ) ) exit;
 if ( ! defined( 'EAE_FILTER_PRIORITY' ) ) {
     define(
         'EAE_FILTER_PRIORITY',
-        (integer) get_option( 'eae_filter_priority', 1000 )
+        (int) get_option( 'eae_filter_priority', 1000 )
     );
 }
 

@@ -129,7 +129,7 @@ function eae_uninstall_hook() {
 function eae_activation_hook() {
     update_option( 'eae_search_in', 'filters' );
     update_option( 'eae_technique', 'entities' );
-    update_option( 'eae_filter_priority', (integer) EAE_FILTER_PRIORITY );
+    update_option( 'eae_filter_priority', (int) EAE_FILTER_PRIORITY );
 }
 
 /**
