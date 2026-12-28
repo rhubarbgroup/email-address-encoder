@@ -75,6 +75,7 @@ You can use the "Page Scanner" found under _Settings -> Email Encoder_ to see wh
 = 1.0.27 =
 
 * Fixed a denial of service vulnerability in email address matching
+* Fixed PHP 8.6 deprecation notices
 
 = 1.0.26 =
 
